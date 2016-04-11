@@ -15,5 +15,6 @@
 
 - You can now enter content into the new field and hit the "Save" button, this will save the contents of the field.
 - In order to pull this field into the front end, you will need to go to the "Layouts" Tab
-- In the "Main Layout" editor, you can pull in this field by entering the short code: {Field:FieldCode} 
-
+- In the "Main Layout" editor, you can pull in this field by entering the short code: {Field:FieldCode} where FieldCode is replaced with what the actual field code is for the newly added field
+- If you start typing Field.. you should get code completion and see all the FieldCode's you can use
+- Once you are done click the "Save" button, the page should refresh and you should be able to see the new field value in the browser panel.
