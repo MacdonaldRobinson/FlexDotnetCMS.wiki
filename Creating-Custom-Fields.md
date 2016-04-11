@@ -5,3 +5,5 @@
 - Group Name: This is optional, this is used to group fields together in the "Main" Tab, A new group will create a new accordion menu containing the fields that are grouped under it.
 - Select a Type: This is a drop down list of predefined Field Types, changing this will change all the fields below it.
 - Front End Layout: This is what determines how the field will render in the front end, you have the ability to put Razor Code in here, so you can actually use foreach loops if conditions etc.
+
+![FieldsTab](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/FieldsTab.jpg)
