@@ -8,4 +8,4 @@
 
 ![QuickEdit](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/QuickEdit.jpg)
 
-* If you would like to edit the current page in the CMS simply click the "Edit In CMS" button, this will take you directly to the page in the CMS
+* If you would like to edit the current page in the CMS simply click the "Edit In CMS" button, this will take you directly to the page in the CMS.
