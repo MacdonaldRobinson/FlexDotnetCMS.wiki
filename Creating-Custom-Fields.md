@@ -1,0 +1,7 @@
+- In order to create custom fields you will need to click on the "Fields" Tab
+- Field Code: This is a string with no spaces, this is what will be used to pull the value of this field into the "Layouts" Tab
+- Field Label: This is the label for the field, which will show up in the "Main" Tab
+- Render Label After Control: If checked the Field Label will be rendered after the control, instead of before it.
+- Group Name: This is optional, this is used to group fields together in the "Main" Tab, A new group will create a new accordion menu containing the fields that are grouped under it.
+- Select a Type: This is a drop down list of predefined Field Types, changing this will change all the fields below it.
+- Front End Layout: This is what determines how the field will render in the front end, you have the ability to put Razor Code in here, so you can actually use foreach loops if conditions etc.
