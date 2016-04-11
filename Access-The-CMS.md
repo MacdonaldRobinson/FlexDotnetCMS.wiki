@@ -8,9 +8,6 @@
 
 ![CMSLoggedIn](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/CMSLoggedIn.jpg)
 
-[Next Step](Editing-a-page)
-
-
 ## Quick Editing from the front end
 
 * Once you are logged in and you browse the front end of the website, you will see a logged in panel / strip show up at the top of every page.
@@ -23,3 +20,6 @@
 
 ![QuickEdit](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/QuickEdit.jpg)
 
+* If you would like to edit the current page in the CMS simply click the "Edit In CMS" button, this will take you directly to the page in the CMS
+
+[Next Step](Editing-a-page)
