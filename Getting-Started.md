@@ -1,10 +1,3 @@
-## Below is what you will need inorder to get started
-* Visual Studio Community 2015
-* .NET 4.5.2 + ( will keep updating this as new versions come out )
-* Microsoft SQL Server 2012 + ( might work with older versions )
-* Microsoft SQL Server Management studio 2012 + ( Once again might work with older versions )
-
-## Getting Started
 * Download the zip file and unzip it to a folder
 * Double click the .sln file, this should open the solution consisting of 3 projects
 * Right click on the "WebApplication" Project and set it as the "Start Up project"
