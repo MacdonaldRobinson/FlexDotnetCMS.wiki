@@ -4,7 +4,8 @@
 <a href="http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart1.jpg" target="_blank">
 ![EditingAPagePart1](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart1.jpg)</a>
 
-* The way I have descided to structure the CMS is that it splits up the Content of the page and the Layout of the page.
+* I have decided to split the Contents of the page and the Layout of the page
+* All the contents for a page will be edited from the "Main" Tab and the Layout of the page will be edited from the "Layouts"
 * Inorder to change the layout of the page you will need to click on the "Layouts" Tab
 * The layout of the page is determend by the HTML that you place in the "Main Layout" Editor
 * The way it works is you can enter whatever HTML you would like to structure the page, and then simply put short codes in places you want to pull in fields
