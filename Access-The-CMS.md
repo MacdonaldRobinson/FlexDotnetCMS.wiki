@@ -1,4 +1,4 @@
-* You can now login to the CMS by going to [domain]/admin/
+* You can login to the CMS by going to [domain]/admin/
 * The default username is: admin
 * The default password is: password
 
