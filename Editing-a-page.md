@@ -15,4 +15,4 @@
 <a href="http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart2.jpg" target="_blank">
 ![EditingAPagePart2](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart2.jpg)</a>
 
-[Next Step](Quick-Editing-from-the-front-end)
+[Next Step](Creating-Custom-Fields)
