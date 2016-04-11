@@ -1,5 +1,3 @@
-## Quick Editing from the front end
-
 * Once you are logged in and you browse the front end of the website, you will see a logged in panel / strip show up at the top of every page.
 
 ![LoggedInPanel](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/LoggedInPanel.jpg)
