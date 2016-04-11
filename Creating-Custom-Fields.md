@@ -7,3 +7,9 @@
 - Front End Layout: This is what determines how the field will render in the front end, you have the ability to put Razor Code in here, so you can actually use foreach loops if conditions etc.
 
 ![FieldsTab](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/FieldsTab.jpg)
+
+- Once you have added a field, you will need to click on the node for the current page in the site tree again.
+- This will reload the page and if you scroll down you will see your newly added field
+
+![CustomFieldsInMainTab](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/CustomFieldsInMainTab.jpg)
+
