@@ -8,3 +8,4 @@
 
 ![CMSLogin](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/CMSLoggedIn.jpg)
 
+[Next Step](Editing-a-page)
