@@ -19,5 +19,6 @@
 - If you start typing Field.. you should get code completion and see all the FieldCode's you can use
 - Once you are done click the "Save" button, the page should refresh and you should be able to see the new field value in the browser panel.
 - You can always go back to the "Fields" Tab and edit, delete, reorder and create new fields
+- The best way to see what each field does is by creating new fields of different types and grouping some fields together by giving them the same Group Name and see how they work.
 
 [Next Step](Quick-Editing-from-the-front-end)
