@@ -13,3 +13,7 @@
 
 ![CustomFieldsInMainTab](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/CustomFieldsInMainTab.jpg)
 
+- You can now enter content into the new field and hit the "Save" button, this will save the contents of the field.
+- In order to pull this field into the front end, you will need to go to the "Layouts" Tab
+- In the "Main Layout" editor, you can pull in this field by entering the short code: {Field:FieldCode} 
+
