@@ -21,4 +21,4 @@
 
 ![Installer](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/Installer.jpg)
 
-
+Move on to [Next Step](Access-The-CMS)
