@@ -18,3 +18,5 @@
 - In the "Main Layout" editor, you can pull in this field by entering the short code: {Field:FieldCode} where FieldCode is replaced with what the actual field code is for the newly added field
 - If you start typing Field.. you should get code completion and see all the FieldCode's you can use
 - Once you are done click the "Save" button, the page should refresh and you should be able to see the new field value in the browser panel.
+
+[Next Step](Quick-Editing-from-the-front-end)
