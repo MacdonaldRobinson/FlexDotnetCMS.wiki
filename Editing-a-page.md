@@ -12,3 +12,5 @@
 * Short codes are denoted by braces "{FieldCode}" for example: {SectiontTitle} will pull in the section title field from the "Main" Tab, {MainContent} will pull in the value entered in the "Main Content" Field under the "Main" Tab etc.
 <a href="http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart2.jpg" target="_blank">
 ![EditingAPagePart2](http://macdonaldrobinson.github.io/FlexDotnetCMS/images/EditingAPagePart2.jpg)</a>
+
+[Next Step](Quick-Editing-from-the-front-end)
