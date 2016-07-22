@@ -1,5 +1,5 @@
 ### Goals
-- Add ability to copy all custom fields from the default language to other languages - Done! in v0.4.0
+- Add ability to copy all custom fields from the default language to other languages **- Done! in v0.4.0**
 - Add ability to automatically inherit role limitations from parent items
 - Remove all dependencies on MasterPages and move the shell HTML into the CMS
 
